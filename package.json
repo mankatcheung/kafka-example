@@ -1,0 +1,29 @@
+{
+  "name": "kafka-example",
+  "version": "1.0.0",
+  "description": "TypeScript Kafka use case demonstrations",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node",
+    "demo:pubsub": "ts-node src/use-cases/pub-sub/run.ts",
+    "demo:event-sourcing": "ts-node src/use-cases/event-sourcing/run.ts",
+    "demo:stream-processing": "ts-node src/use-cases/stream-processing/run.ts",
+    "demo:dlq": "ts-node src/use-cases/dead-letter-queue/run.ts",
+    "demo:resilient": "ts-node src/use-cases/resilient-producer/run.ts",
+    "demo:logging": "ts-node src/use-cases/centralized-logging/run.ts",
+    "kafka:up": "docker compose up -d",
+    "kafka:down": "docker compose down",
+    "kafka:logs": "docker compose logs -f kafka-1 kafka-2 kafka-3",
+    "cluster:info": "ts-node src/cluster-info.ts",
+    "capacity:plan": "ts-node src/capacity-planner.ts",
+    "demo:all": "ts-node src/run-all.ts"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
