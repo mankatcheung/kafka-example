@@ -11,6 +11,7 @@
     "demo:dlq": "ts-node src/use-cases/dead-letter-queue/run.ts",
     "demo:resilient": "ts-node src/use-cases/resilient-producer/run.ts",
     "demo:logging": "ts-node src/use-cases/centralized-logging/run.ts",
+    "demo:order": "ts-node src/use-cases/ordered-events/run.ts",
     "kafka:up": "docker compose up -d",
     "kafka:down": "docker compose down",
     "kafka:logs": "docker compose logs -f kafka-1 kafka-2 kafka-3",

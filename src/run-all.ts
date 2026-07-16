@@ -12,6 +12,7 @@ const demos = [
   "src/use-cases/dead-letter-queue/run.ts",
   "src/use-cases/resilient-producer/run.ts",
   "src/use-cases/centralized-logging/run.ts",
+  "src/use-cases/ordered-events/run.ts",
 ];
 
 for (const demo of demos) {
